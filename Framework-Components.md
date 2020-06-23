@@ -1,0 +1,17 @@
+# Framework Components
+## User Interfaces
+To suit the requirements of different users, the framework hosts different kinds of user interfaces that can be configured for the individual user. User interfaces in the framework are developed in JavaScript and have to extend a base class. The inheritance makes user interfaces exchangeable and new user interfaces are developed with ease. When the webpage has fully loaded, it is injected into the webpage, instantiated, configured and finally presented to the user.
+
+## Widgets
+Each user interface can host widgets that allow users to trigger help provided by the framework. A widget in the framework can be developed with any valid HTML element, and is created within the initialization of the user interface. Like a user interface, widgets have to extend a base class, are developed in JavaScript that creates the desired HTML elements, and are styled with CSS. This inheritance makes widgets exchangeable for the individual user and new widgets can be developed and integrated into the framework with ease. Widgets allow the user to select a certain part of the webpage where they need help an action.
+
+Widgets always produce the input data for the underlying functions or for a combination of functions that the framework offers. Input data is sent around with input/output types explained in the next chapter. A single widget can support multiple input/output types and can be matched to any function that would accept this type.
+
+
+
+Engines are containers for engine functions that match thematically the same purpose or use similar JavaScript code. Engines can provide multiple engine functions that that convert input to an output. Engine Functions are implemented in JavaScript and are triggered by a widget. Like widgets, functions have to extend a base class, which makes it easier for other developers to extend the framework with new functions. Functions accept one or more of the input/output types that a widget passes as a parameter when called. Functions use this input in combination with the user profile to personalize the content for the individual user. Currently the framework differentiates between two function types: 
+# Remote Function: a function that is performed in the cloud. This is usually for things that need computation power or are too complex to be calculated in the client. An example for that would be a Text-To-Speech function. It would take the text to be synthesized and then invoke the used Text-To-Speech endpoint to create the speech. 
+# Local Function: a function that is injected in the client. These are mostly layout functions that do not require cloud computation or database connections etc. Each function returns an input/output type, which can be used as input for another function or is used as input for the presentation of the result.
+
+## Presentations
+After a framework function was triggered by an event, the result – if there is any – is rendered within the webpage by a presentation. Similar to a user interface, presentations have to extend a base class, are developed in JavaScript to create the needed HTML elements and are styled with CSS. This inheritance makes it very easy for developers to contribute new presentations to the framework. Presentations of a framework result can be exchanged with other presentation as long as the new presentation supports the required input/output type of the matched function.
