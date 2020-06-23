@@ -1,0 +1,20 @@
+The Easy Reading framework is designed as a centralized cloud service which hosts the user profile and an extendable amount of engines that can convert content into another easier to understand or alternative form. Whenever the user creates a request for translating/annotating/adapting (parts of) content the framework creates a query to the connected content/interaction conversion engines. The conversion engines can be something very basic like a dictionary for loanwords or something very complex like engines that analyse the meaning of a sentence or rearranging display and interaction modalities
+
+ ![architecture as described by the test bellow](https://user-images.githubusercontent.com/8376341/84857007-c1a71600-b070-11ea-9fb9-16e82d540cf8.png)
+Figure 1: Easy Reading Architecture
+The system hosts 5 components:
+•	User Tracking: This is the external tracking component that tracks the user's actions, gaze and tries to estimate the current state of the user.
+•	Carer Backdoor: This is a backdoor function for carers to edit the profile and preferences of their clients. The backdoor also hosts the functionality to convert content manually into an easier to understand format as this is currently technically not feasible to be produced automatically. 
+•	Easy Reading Framework: Central piece of the whole architecture that acts as main connection point for all clients and carers. Based on the user profile the system handles the requests accordingly. Within the cloud there are several main components that maintain the service:
+o	Controller: Evaluates and handles all requests from clients and
+tracking 
+o	Profile Storage: Central storage for all user profiles. Therefore users can log in on different devices and always have the latest and most complete profile available.
+o	UI-Builder: Builds a personalized optimized user interface based on
+the user profile
+o	Service Matcher: Triggers conversion of content, based on the user profile and settings. 
+
+Whenever clients sign in with their account using the client endpoint, their user profile is fetched in a secure way. Depending on the user profile, the interface builder creates a personalized user interface and sends it back to the client. This interface contains a personalized set of options for content conversion. The content conversion engines can either run on the same cloud or be an external service running on an external server. Engines have a standardized API making it easy for external researchers or companies to extend the existing solution with their own product. As all the software that is developed within the project will be open source, companies and research faculties will also be able to set up their own private version of the framework or add a new conversion engine to the existing system. As everything is loosely coupled this solution is very easily extended and scalable. The infrastructure will also allow integrating commercial conversion services that require some payment or license from the user to acquire. Whenever the user or the tracking engine in cooperation with the profile creates a request for converting parts or a whole document into an easier to understand format the Easy Reading creates a query, again based on the user profile and the actual user behaviour, to the connected content/interaction conversion engines. The result of the query is then combined by the tool into a single output and displayed to the user
+•	Engines: These are typically third party services that aid the end users by adapting or converting input into an easier to understand format. Engines have a standardized API making it easy for external researchers or companies to extend the existing solution with their own product.
+•	Clients: 
+o	Browser extensions (Firefox Chrome): These clients are implemented as browser extensions and communicate with the framework. User interfaces are injected directly into the web-page. External assets like images can be provided by an https server running on the same server. 
+o	Mobile apps: For iOS an app was developed, that communicates with the framework. For Android, an extension for the Yandex  browser was implemented.
