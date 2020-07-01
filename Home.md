@@ -8,7 +8,7 @@ Whenever the user creates a request for translating/annotating/adapting (parts o
 ## For developers
 Please see:
 
-* [Getting Started](https://github.com/IISJKU/Easy-Reading/wiki/Getting-started) - the key steps 
+* [Getting Started](https://github.com/IISJKU/Easy-Reading/wiki/Getting-Started) - the key steps 
 ** [installations](https://github.com/IISJKU/Easy-Reading/wiki/Installations) - this is the first step for all developers 
 ** getting started to [extend the framework with a new engine](https://github.com/IISJKU/Easy-Reading/wiki/Extending-the-Framework-with-new-Functionality)
 
