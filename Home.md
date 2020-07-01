@@ -8,13 +8,13 @@ Whenever the user creates a request for translating/annotating/adapting (parts o
 ## For developers
 Please see:
 
-* Getting started - the key steps:
-** installation - this is the first step for all developers 
-** getting started to extend the framework with a new engine
+* [Getting Started](https://github.com/IISJKU/Easy-Reading/wiki/Getting-started) - the key steps 
+** [installations](https://github.com/IISJKU/Easy-Reading/wiki/Installations) - this is the first step for all developers 
+** getting started to [extend the framework with a new engine](https://github.com/IISJKU/Easy-Reading/wiki/Extending-the-Framework-with-new-Functionality)
 
 * The developer guide: You can download the [full developer guide](https://github.com/IISJKU/EasyReading-dev/files/4790438/DeveloperGuide.docx). You can also access the different sections on this wiki (see left hand menu)
-* Security review (this directory)
-* The process for going live
+* [Security review ](https://github.com/IISJKU/Easy-Reading/wiki/Easy-Reading-security-and-privacy-review)(this directory)
+* [The process](https://github.com/IISJKU/Easy-Reading/wiki/Process-for-adding-new-engines-to-the-Easy-Reader-Framework) for going live
 
 For bugs and discussions we currently have the following addresses:
 
