@@ -6,13 +6,14 @@ The EasyReading framework acts as a centralized cloud service that hosts the use
 Whenever the user creates a request for translating/annotating/adapting (parts of) content the framework creates a query to the connected content/interaction conversion engines. The conversion engines can be something very basic like a dictionary for loanwords or something very complex like engines that analyse the meaning of a sentence or rearranging display and interaction modalities Engines make use of the personal knowledge base (e.g. personal pictures, videos, symbols, text snippets). Besides translating/annotating/adapting proven features for alternative presentation can be used (e.g. TTS). “Easy Reading” therefore is planned to be extendable to include new conversion engines.  
 
 ## For developers
-Please see:
+Start with:
 
-##[Getting Started](https://github.com/IISJKU/Easy-Reading/wiki/Getting-Started) - the key steps include: 
-### [installations](https://github.com/IISJKU/Easy-Reading/wiki/Installations) - this is the first step for all developers 
-### getting started to [extend the framework with a new engine](https://github.com/IISJKU/Easy-Reading/wiki/Extending-the-Framework-with-new-Functionality)
-### also look at the [templates](https://github.com/IISJKU/Easy-Reading/tree/master/components) in the components directory to get started adding any components you need to extend
+* [Getting Started](https://github.com/IISJKU/Easy-Reading/wiki/Getting-Started) - the key steps include: 
+* [installations](https://github.com/IISJKU/Easy-Reading/wiki/Installations) - this is the first step for all developers 
+* getting started to [extend the framework with a new engine](https://github.com/IISJKU/Easy-Reading/wiki/Extending-the-Framework-with-new-Functionality)
+* also look at the [templates](https://github.com/IISJKU/Easy-Reading/tree/master/components) in the components directory to get started adding any components you need to extend
 
+Also see:
 * The developer guide: You can download the [full developer guide](https://github.com/IISJKU/EasyReading-dev/files/4790438/DeveloperGuide.docx). You can also access the different sections on this wiki (see left hand menu)
 * [Security review ](https://github.com/IISJKU/Easy-Reading/wiki/Easy-Reading-security-and-privacy-review)(this directory)
 * [The process](https://github.com/IISJKU/Easy-Reading/wiki/Process-for-adding-new-engines-to-the-Easy-Reader-Framework) for going live
